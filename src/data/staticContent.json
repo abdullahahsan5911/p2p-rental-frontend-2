@@ -1,11 +1,17 @@
 {
   "categories": [
-    { "icon": "Camera", "label": "Photography", "count": "2.4k" },
-    { "icon": "Bike", "label": "Sports", "count": "4.1k" },
-    { "icon": "Package", "label": "Outdoors", "count": "3.2k" },
-    { "icon": "Zap", "label": "Tech & Gadgets", "count": "1.8k" },
-    { "icon": "Wrench", "label": "Tools", "count": "5.6k" },
-    { "icon": "Waves", "label": "Water Sports", "count": "980" }
+    { "icon": "Camera",   "label": "Photography",   "count": "2.4k" },
+    { "icon": "Bike",     "label": "Sports",         "count": "4.1k" },
+    { "icon": "Package", "label": "Outdoors",        "count": "3.2k" },
+    { "icon": "Zap",     "label": "Tech & Gadgets",  "count": "1.8k" },
+    { "icon": "Wrench",  "label": "Tools",           "count": "5.6k" },
+    { "icon": "Waves",   "label": "Water Sports",    "count": "980"  },
+    { "icon": "Car",     "label": "Vehicles",        "count": "640"  },
+    { "icon": "Home",    "label": "Home & Garden",   "count": "1.2k" },
+    { "icon": "Music",   "label": "Music & Audio",   "count": "870"  },
+    { "icon": "Baby",    "label": "Kids & Baby",     "count": "430"  },
+    { "icon": "PawPrint","label": "Pet Gear",        "count": "290"  },
+    { "icon": "Dumbbell","label": "Fitness",         "count": "520"  }
   ],
   "trustFeatures": [
     { "icon": "Shield", "title": "Verified Listings", "desc": "Every item checked and every owner identity-verified before going live." },

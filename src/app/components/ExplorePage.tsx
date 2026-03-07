@@ -8,7 +8,7 @@ import {
   Heart
 } from "lucide-react";
 
-const CATEGORIES = ["All", "Photography", "Sports", "Outdoors", "Tech", "Tools", "Water Sports"];
+const CATEGORIES = ["All", "Photography", "Sports", "Outdoors", "Tech", "Tools", "Water Sports", "Vehicles", "Home & Garden", "Music & Audio", "Kids & Baby", "Pet Gear", "Fitness"];
 
 function GridCard({ item }: { item: Listing }) {
   const navigate = useNavigate();
