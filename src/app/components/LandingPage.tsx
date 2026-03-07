@@ -464,7 +464,7 @@ export function LandingPage() {
           <div className="flex items-end justify-between mb-8">
             <h2 className="text-[28px] font-semibold text-foreground">Browse by Category</h2>
             <button
-              onClick={() => navigate("/explore")}
+              onClick={() => navigate("/categories")}
               className="hidden md:flex items-center gap-1 text-sm font-medium text-primary hover:text-[#059669] transition-colors"
             >
               View All →
@@ -475,7 +475,7 @@ export function LandingPage() {
             {CATEGORIES.map(({ icon: Icon, label, count }) => (
               <button
                 key={label}
-                onClick={() => navigate("/explore?cat=" + label)}
+                onClick={() => navigate("/categories?cat=" + encodeURIComponent(label))}
                 className="group flex flex-col items-center gap-3 p-5 rounded-xl border border-border bg-background hover:border-[#D1D5DB] hover:shadow-md transition-all duration-200"
               >
                 <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center group-hover:bg-[#E5E7EB] dark:group-hover:bg-accent transition-colors">
@@ -488,15 +488,15 @@ export function LandingPage() {
               </button>
             ))}
             <button
-              onClick={() => navigate("/explore")}
+              onClick={() => navigate("/categories")}
               className="flex flex-col items-center gap-3 p-5 rounded-xl border border-dashed border-border bg-background hover:border-primary/50 hover:bg-primary/5 transition-all duration-200"
             >
               <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center">
                 <Plus size={20} className="text-muted-foreground" />
               </div>
               <div className="text-center">
-                <div className="text-[14px] font-medium text-foreground">More</div>
-                <div className="text-[12px] text-muted-foreground mt-0.5">Suggest a category</div>
+                <div className="text-[14px] font-medium text-foreground">All 18+</div>
+                <div className="text-[12px] text-muted-foreground mt-0.5">Browse all categories</div>
               </div>
             </button>
           </div>
