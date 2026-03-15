@@ -109,7 +109,7 @@ export function AboutPage() {
         <div className="grid md:grid-cols-3 gap-6">
           {[
             { name: "Jamie L.", text: "I've rented cameras, bikes, and camping gear. Every single transaction has been smooth. The trust system really works.", rating: 5, location: "Brooklyn, NY" },
-            { name: "Priya S.", text: "As an owner I've made over $3,000 renting my camera kit. RentConnect handles all the scary parts — payments, identity, disputes.", rating: 5, location: "Denver, CO" },
+            { name: "Prffiya S.", text: "As an owner I've made over $3,000 renting my camera kit. RentConnect handles all the scary parts — payments, identity, disputes.", rating: 5, location: "Denver, CO" },
             { name: "Marcus R.", text: "The escrow system gave me the confidence to rent out expensive gear. I've never had an issue.", rating: 5, location: "Austin, TX" },
           ].map((t) => (
             <div key={t.name} className="rounded-xl border border-border bg-card p-6">
